@@ -70,5 +70,8 @@
     "lint": "eslint .",
     "test": "npm run lint && npm run check:format && npm run check:generated && npm run build:native && node --test bindings/node/*_test.js && tree-sitter test",
     "test:wasm": "npm run build:wasm && node --test bindings/wasm/*_test.js"
+  },
+  "allowScripts": {
+    "tree-sitter-cli@0.27.2": true
   }
 }
